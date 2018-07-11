@@ -6,7 +6,7 @@ The RIESGOS project aims to provide reusable software components, so there is a 
 
 The [Open Geospatial Consortium (OGC)](http://www.opengeospatial.org/) is a consortium with members from industry, research and academia with the aim to facilitate interoperability in the geospatial technology domain by means of open technical standards. In RIESGOS, we plan to rely on OGC standards in order to ensure interoperability between the different components developed in RIESGOS, but also with external spatial data infrastructures and (geographic) information systems.
 
-A good introduction into Web Services and OGC standards is provided in [a tutorial on OGC's Elearning platform](https://www.google.com http://cite.opengeospatial.org/pub/cite/files/edu/index.html "OGC Tutorial").
+A good introduction into Web Services and OGC standards is provided in [a tutorial on OGC's Elearning platform](http://cite.opengeospatial.org/pub/cite/files/edu/index.html "OGC Tutorial").
 
 The core services currently considered in RIESGOS are:
 * Web Map Service (WMS): Web Service for providing (rendered) coverage data in image formats, e.g. GeoTIFF.
