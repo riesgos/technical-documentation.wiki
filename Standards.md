@@ -14,3 +14,7 @@ The core services currently considered in RIESGOS are:
 * Web Processing Service (WPS): Web Service for providing geoprocessing functionality in the Web.
 
 ### Web processing service (WPS)
+
+The official website containing the standard can be found [here](http://www.opengeospatial.org/standards/wps).
+
+The implementation provided by 52°North is available as Open Source on [GitHub](https://github.com/52North/WPS). More background information is provided at [52°North's WPS website](https://52north.org/software/software-projects/wps/).
