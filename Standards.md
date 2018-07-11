@@ -13,8 +13,12 @@ The core services currently considered in RIESGOS are:
 * Web Feature Service (WFS): Web Service for providing vector data, e.g. streets or points of interest, in common GIS formats, e.g. Geography Markup Language or GeoJSON.
 * Web Processing Service (WPS): Web Service for providing geoprocessing functionality in the Web.
 
-### Web processing service (WPS)
+### Web Processing Service (WPS)
+
+The OGC Web Processing Service (WPS) provides a common interface for exposing geoprocessing functionality as Web Services, ranging from simple GIS operators like buffering lines up to complex environmental models. In RIESGOS, we intend to use the WPS standard as a basis for providing Web Services for the different hazard simulation and risk assessment models. Furthermore, the WPS allows to orchestrate a number of services into a workflow (synonym to pipeline). 
 
 The official website containing the standard can be found [here](http://www.opengeospatial.org/standards/wps).
 
-The implementation provided by 52°North is available as Open Source on [GitHub](https://github.com/52North/WPS). More background information is provided at [52°North's WPS website](https://52north.org/software/software-projects/wps/).
+The implementation provided by 52°North is available as Open Source on [GitHub](https://github.com/52North/WPS). More background information is provided at [52°North's WPS website](https://52north.org/software/software-projects/wps/), including a description how to set up a WPS server.
+
+There are also a lot of research papers on Web Based Geoprocessing. A good starting point may be the Special Issue of the Computers & Geosciences journal [Towards a Geoprocessing Web](https://www.sciencedirect.com/journal/computers-and-geosciences/vol/47).
