@@ -19,6 +19,8 @@ The OGC Web Processing Service (WPS) provides a common interface for exposing ge
 
 The official website containing the standard can be found [here](http://www.opengeospatial.org/standards/wps).
 
+As part of the general OGC tutorial, a useful [first step introduction](http://cite.opengeospatial.org/pub/cite/files/edu/wps/text/basic-index.html) is given as part of this tutorial.
+
 The implementation provided by 52°North is available as Open Source on [GitHub](https://github.com/52North/WPS). More background information is provided at [52°North's WPS website](https://52north.org/software/software-projects/wps/), including a description how to set up a WPS server.
 
 There are also a lot of research papers on Web Based Geoprocessing. A good starting point may be the Special Issue of the Computers & Geosciences journal [Towards a Geoprocessing Web](https://www.sciencedirect.com/journal/computers-and-geosciences/vol/47).
